@@ -7,3 +7,5 @@
 ## Usage Guidelines
 1. Reference the Gist permalink in partner onboarding tickets for quick copy-paste headers.
 2. Check the Gist **Revisions** tab whenever new security headers are added.
+
+- See [Troubleshooting Checklist] (./troubleshooting-checklist.md) for endpoint debugging steps
